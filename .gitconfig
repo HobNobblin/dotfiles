@@ -9,7 +9,7 @@
 	d = difftool
 [user]
 	name = Mike Fawcett
-	email = mike.fawcett@aig.com
+	email = mike.fawcett@gmail.com
 [diff]
 	tool = vimdiff
 [difftool]
